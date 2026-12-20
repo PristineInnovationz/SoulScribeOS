@@ -1,23 +1,20 @@
 {
-  "name": "SoulScribe OS",
+  "name": "SoulScribe OS — Gospel R&B Studio",
   "short_name": "SoulScribe OS",
-  "description": "Gospel R&B Songwriting Suite, Rhodes Chord Player & Vocal Booth Teleprompter",
-  "start_url": "./index.html",
+  "start_url": "./",
   "display": "standalone",
-  "background_color": "#0f0f12",
-  "theme_color": "#0f0f12",
+  "background_color": "#0c0b0e",
+  "theme_color": "#0c0b0e",
   "icons": [
     {
       "src": "./apple-touch-icon.png",
       "sizes": "180x180",
-      "type": "image/png",
-      "purpose": "any"
+      "type": "image/png"
     },
     {
       "src": "./icon-512.png",
       "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any maskable"
+      "type": "image/png"
     }
   ]
 }
